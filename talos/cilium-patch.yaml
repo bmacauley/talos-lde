@@ -1,0 +1,6 @@
+# talos/cilium-patch.yaml
+cluster:
+  network:
+    cni:
+      name: none   # disable Flannel, we’ll install Cilium ourselves
+

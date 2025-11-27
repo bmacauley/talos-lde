@@ -1,0 +1,9 @@
+[project]
+name = "talos-lde"
+version = "0.1.0"
+description = "Talos LDE scripts"
+requires-python = ">=3.8"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
